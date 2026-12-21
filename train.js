@@ -16,4 +16,4 @@ function reverseSentence(str) {
   return reversed.join(" ");
 }
 
-console.log(reverseSentence("we like coding"));
+console.log(reverseSentence("onangni emmagur"));
