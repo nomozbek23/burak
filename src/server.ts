@@ -1,5 +1,2 @@
-// Architectual pattern: MVC, DI, MVP
-
-// MVC - Modell View Controller
-
-// Design Pattern: Middleware, Decotar
+import dotenv from "dotenv";
+dotenv.config();
