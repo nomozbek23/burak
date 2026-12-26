@@ -1,3 +1,26 @@
+// TASK N:
+
+// masalaning izohi:
+
+// Shunday function yozing, u string qabul qilsin va string
+// palindrom yani togri oqilganda ham, orqasidan oqilganda
+// ham bir hil oqiladigan soz ekanligini aniqlab boolean
+// qiymat qaytarsin.
+
+// MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
+
+// masalaning yechimi:
+
+function palindromCheck(str: string) {
+  const clean = str.toLowerCase();
+  const teskari = clean.split("").reverse().join("");
+  return clean === teskari;
+}
+
+console.log(palindromCheck("dad"));
+console.log(palindromCheck("sonon"));
+//==========================================================
+
 // TASK M:
 
 // masalaning izohi:
@@ -11,14 +34,14 @@
 
 // masalaning yechimi:
 
-function getSquareNumbers(numbers: number[]) {
-  return numbers.map((num) => ({
-    number: num,
-    square: num * num,
-  }));
-}
+// function getSquareNumbers(numbers: number[]) {
+//   return numbers.map((num) => ({
+//     number: num,
+//     square: num * num,
+//   }));
+// }
 
-console.log(getSquareNumbers([1, 2, 3]));
+// console.log(getSquareNumbers([1, 2, 3]));
 // [{ number: 1, square: 1 }, { number: 2, square: 4 }, { number: 3, square: 9 }]
 
 //==========================================================
