@@ -1,3 +1,16 @@
+/* Project Stsndarts:
+  - Logging standarts
+  - Naming standarts
+      function, method, variable => CAMEL     goHome
+      class => PASCAL                         MemberService
+      folder => KEBAB                         
+      css => SNAKE                            button_style
+  - Error handlings
+  
+ */
+
+//==========================================================
+
 // TASK N:
 
 // masalaning izohi:
@@ -11,15 +24,15 @@
 
 // masalaning yechimi:
 
-function palindromCheck(str: string) {
-  const clean = str.toLowerCase();
-  const teskari = clean.split("").reverse().join("");
-  return clean === teskari;
-}
+// function palindromCheck(str: string) {
+//   const clean = str.toLowerCase();
+//   const teskari = clean.split("").reverse().join("");
+//   return clean === teskari;
+// }
 
-console.log(palindromCheck("dad"));
-console.log(palindromCheck("sonon"));
-//==========================================================
+// console.log(palindromCheck("dad"));
+// console.log(palindromCheck("sonon"));
+// //==========================================================
 
 // TASK M:
 
