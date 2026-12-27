@@ -7,6 +7,7 @@ restaurantController.goHome = (req: Request, res: Response) => {
   try {
     console.log("goHome");
     res.send("Home Page");
+    // send | json | redirecct | end | render
   } catch (err) {
     console.log("Error, goHome:", err);
   }
@@ -27,4 +28,23 @@ restaurantController.getSignup = (reg: Request, res: Response) => {
     console.log("Error, getSignup:", err);
   }
 };
+
+restaurantController.processLogin = (reg: Request, res: Response) => {
+  try {
+    console.log("processLogin");
+    res.send("DONE");
+  } catch (err) {
+    console.log("Error, processLogin:", err);
+  }
+};
+
+restaurantController.processSignup = (reg: Request, res: Response) => {
+  try {
+    console.log("processSignup");
+    res.send("DONE");
+  } catch (err) {
+    console.log("Error, processSignup:", err);
+  }
+};
+
 export default restaurantController;
