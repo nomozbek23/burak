@@ -39,7 +39,13 @@ class MemberService {
       throw new Errors(HttpCode.UNAUTHORIZED, Message.WRONG_PASSWORD);
     }
 
-    return await this.memberModel.findById(member._id).exec();
+    // return await this.memberModel.findById(member._id).exec();
+    // tepadagi variant orqali qilganimda return ishlamadi, xatoni juda kop izlab kordik,
+    // topa olmay oxiri AI orqali quyidagi kodlarni yozdik.
+
+    const result = await this.memberModel.findById(member._id).exec();
+    if (!result) throw new Errors(HttpCode.NOT_FOUND, Message.NO_MEMBER_NICK);
+    return result as unknown as Member;
   }
 }
 export default MemberService;
