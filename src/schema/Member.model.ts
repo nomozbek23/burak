@@ -40,6 +40,7 @@ const memberSchema = new Schema(
     memberDesc: {
       type: String,
     },
+
     memberImage: {
       type: String,
     },
