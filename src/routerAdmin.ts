@@ -1,5 +1,5 @@
 import express from "express";
-import restaurantController from "./controllers/restaurent.controller";
+import restaurantController from "./controllers/restaurant.controller";
 const routerAdmin = express.Router();
 
 /** Restaurant */

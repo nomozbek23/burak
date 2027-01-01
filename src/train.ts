@@ -1,3 +1,12 @@
+//==========================================================
+
+/**
+ Traditional FD   => SSR => EJS
+ Modern FD        => SPA  => REACT
+ */
+
+//==========================================================
+
 // TASK P
 
 // masalaning izohi:
@@ -8,11 +17,11 @@
 // MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
 // masalaning yechimi:
-function objectToArray(obj: Record<string, number>): [string, number][] {
-  return Object.entries(obj);
-}
+// function objectToArray(obj: Record<string, number>): [string, number][] {
+//   return Object.entries(obj);
+// }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 //==========================================================
 
