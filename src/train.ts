@@ -1,5 +1,29 @@
 //==========================================================
 
+//TASK Q:
+
+//masalaning izohi:
+
+// Shunday function yozing, u 2 ta parametrga ega bo'lib
+// birinchisi object, ikkinchisi string bo'lsin.
+// Agar qabul qilinayotgan ikkinchi string, objectning
+// biror bir propertysiga mos kelsa, 'true', aks holda mos kelmasa 'false' qaytarsin.
+
+// MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
+// Ushbu misolda, 'model' string, objectning propertysiga mos kelganligi uchun 'true' natijani qaytarmoqda
+
+// masalaning yechimi:
+
+function hasProperty(obj: object, property: string): boolean {
+    return Object.keys(obj).includes(property);
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"));
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "year"));
+
+//==========================================================
+
 /**
  Traditional FD   => SSR => EJS
  Modern FD        => SPA  => REACT
